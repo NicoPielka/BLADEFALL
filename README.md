@@ -50,12 +50,14 @@
 
 **@Defaultio** : Creator of the Spring module, used for camera/movement smoothing.
 
-This README and release format was inspired by [**SPEARHEAD**](https://github.com/Nyemse/SPEARHEAD) by **[@Nyemse](https://github.com/Nyemse)** — a great free gun system for Roblox, well worth checking out if you need a shooting system alongside this melee system.
+**@Nyemse** : Creator of [SPEARHEAD](https://github.com/Nyemse/SPEARHEAD), a free gun system for Roblox that inspired this README's format — well worth checking out if you need a shooting system alongside this melee system.
 
 ---
 
 Built by **Nico44_HDE**
+
 Discord (personal): `akironyx`
+
 Echofall Discord: https://discord.gg/FNSdPeDe9V
 
 ## License
