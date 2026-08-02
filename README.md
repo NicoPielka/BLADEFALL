@@ -59,7 +59,3 @@ Built by **Nico44_HDE**
 Discord (personal): `akironyx`
 
 Echofall Discord: https://discord.gg/FNSdPeDe9V
-
-## License
-
-MIT — do whatever you want with it.
