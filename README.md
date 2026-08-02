@@ -34,7 +34,6 @@
    | `UngroupInSoundService` | `SoundService` |
 
 3. Delete the now-empty wrapper folders
-4. The Katana/Greatsword/Medkit/Bandage tools default to `ServerStorage.Items` — move them into `StarterPack` if you want players to spawn with them equipped, or write your own distribution logic
 
 ## Requirements to add new weapons
 
