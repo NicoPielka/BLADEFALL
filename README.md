@@ -3,7 +3,7 @@
 - To download Bladefall, go to the [releases](../../releases) page
 - For setup and how to add new weapons, see below (or the in-game `ReadMe` script included in the package)
 - Found a bug or have a suggestion? Open an [issue](../../issues) or drop it in the `#bug-report` channel on the [Discord server](https://discord.gg/FNSdPeDe9V)
-- Bladefall was originally built as the melee combat system for my game, **[Echofall](https://www.roblox.com/games/91445618337722/Echofall)** — [join the Discord](https://discord.gg/FNSdPeDe9V) to stay updated on both
+- Bladefall was originally built as the melee combat system for my game, **[Echofall](https://www.roblox.com/games/91445618337722/Echofall)**
 
 ---
 
