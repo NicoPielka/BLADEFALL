@@ -15,7 +15,7 @@
 - Hitmarkers: white / orange (headshot) / red (kill) / blue (blocked)
 - Healing system: Medkit and Bandage
 - Ragdoll death, death screen, sprint/crouch/stamina movement
-- Centralized `GameConfig` — tune almost everything without touching core scripts
+- Centralized `GameConfig` - tune almost everything without touching core scripts
 - Built to be extended: nothing in the core scripts assumes a specific weapon
 
 ## Setup
@@ -37,8 +37,8 @@
 
 ## Requirements to add new weapons
 
-- **Rig Edit** — placing the Grip's Top/Bottom attachments
-- **Moon Animator** — creating swing/equip/block/idle animations
+- **Rig Edit** - placing the Grip's Top/Bottom attachments
+- **Moon Animator** - creating swing/equip/block/idle animations
 
 ---
 
