@@ -37,7 +37,7 @@
 
 ## Requirements to add new weapons
 
-- **Rig Edit** - placing the Grip's Top/Bottom attachments
+- **Rig Edit** - placing the Grip's Top/Bottom attachments aswell as Motor6D in Right Arm
 - **Moon Animator** - creating swing/equip/block/idle animations
 
 ---
@@ -55,7 +55,5 @@
 ---
 
 Built by **Nico44_HDE**
-
-Discord (personal): `akironyx`
 
 Echofall Discord: https://discord.gg/FNSdPeDe9V
