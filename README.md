@@ -27,7 +27,7 @@
    |---|---|
    | `UngroupInReplicatedStorage` | `ReplicatedStorage` |
    | `UngroupInServerScriptService` | `ServerScriptService` |
-   | `UngroupInServerStorage` | `ServerStorage` |
+   | `UngroupInStarterPack` | `StarterPack` |
    | `UngroupInStarterGui` | `StarterGui` |
    | `UngroupInStarterCharacterScripts` | `StarterPlayer.StarterCharacterScripts` |
    | `UngroupInStarterPlayerScripts` | `StarterPlayer.StarterPlayerScripts` |
